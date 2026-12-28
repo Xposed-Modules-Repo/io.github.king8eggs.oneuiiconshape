@@ -39,3 +39,48 @@ Theme Park is Samsung's official, no-root theming tool: it applies icon theme pa
 Source code, build instructions and issue tracking: https://github.com/King8eggs/OneUI-Icon-Shape
 
 Licensed under GPL-3.0.
+
+---
+
+# OneUI Icon Shape（繁體中文）
+
+一個 LSPosed 模組（libxposed API 101），強制 Samsung One UI Home 的圖示套用統一形狀——包括三星圖示托盤平常保留預設 squircle 的傳統（非自適應）圖示——並涵蓋設定 app 列表與通知欄圖示。
+
+本模組**僅在作者本人的手機與環境測試過**：Galaxy S26 Ultra、Android 17、One UI Home 18.0.07.53（`com.sec.android.app.launcher`）、KernelSU + LSPosed。其他機型、One UI 版本或 root 環境皆未測試，在其他裝置上可能可用、部分可用，或完全不能用。
+
+## 功能
+
+- 15 種圖示形狀：斜切、圓形、圓角方形、正方形、squircle、六角形、八角形、菱形、五角形、水滴、葉形、拱形、盾形、心形、星形
+- 每種形狀可個別調整（各自記住設定）：縮放、旋轉、圓角平滑、斜切疊加，並可重置
+- 套用範圍：主畫面、程式集、Dock、資料夾圖示、設定 app 列表、通知欄圖示
+- 自訂個別 app 圖示（含 system app），以精確套件名套用、直接覆蓋；按 Save settings 後自訂圖示也會套形狀
+- 逐 app 恢復預設圖示，同時保留選定的形狀
+- 圖示 DB 工具：清除／重新生成、直接改寫、復原（需 root）
+
+## 系統需求
+
+- 已 root 的 Samsung 裝置，LSPosed 支援 libxposed API 101
+- 作用域：One UI Home（`com.sec.android.app.launcher`）、設定（`com.android.settings`）、SystemUI（`com.android.systemui`）
+- 模組 app 需要 root 權限（套用形狀變更會清除桌面圖示快取）
+
+## 與 Good Lock Theme Park 有何不同？
+
+Theme Park 是三星官方、免 root 的主題工具：套用圖示主題包、顏色與特效到全機。本模組則直接 Hook One UI Home 的圖示管線（root + LSPosed），把選定的形狀強制套到每個圖示——包括 Theme Park 不處理的傳統圖示——並涵蓋設定與通知欄圖示、逐形狀調整與自訂個別圖示。只是想要圓一點的圖示、不用 root，用 Theme Park 就好。
+
+## 已知問題與可能的破圖情況
+
+- 部分圖示可能出現內圈或殘留外框（原始 squircle 素材已烘入快取 Bitmap）。
+- 漸層或放射線條素材在角落可能出現顏色對不上或線條被截斷。
+- 透明角落的自訂圖示可能殘留外框／陰影，清快取後消失。
+- 改形狀或自訂圖示後，舊快取圖示可能保留到按 Save settings 或 Clear icon DB 為止。
+- 長按深層捷徑彈出圖示未套形狀。
+- 資料夾背景形狀為盡力而為。
+- 僅測試一台裝置（見上）；本模組 Hook One UI Home 內部類別，三星更新後即使同一台裝置也可能失效。
+- DB 改寫按鈕可能導致 One UI Home crash；推薦按完 Rewrite 後緊接著按 Clear icon DB + restart launcher & settings。
+- 復原方式：用 Restore DB icons，或停用模組後重開機。
+
+## 原始碼
+
+原始碼、編譯說明與問題回報：https://github.com/King8eggs/OneUI-Icon-Shape
+
+授權：GPL-3.0。
