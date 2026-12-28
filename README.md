@@ -2,7 +2,7 @@
 
 An LSPosed module (libxposed API 101) that forces a uniform icon shape on Samsung One UI Home — including legacy / non-adaptive icons that Samsung's icon tray normally leaves in the default squircle — plus the Settings app list and notification shade icons.
 
-Developed and tested **only on the author's own phone and setup**: Galaxy S26 Ultra, Android 17, One UI Home 18.0.07.53 (`com.sec.android.app.launcher`), KernelSU + LSPosed. It has not been tested on any other model, One UI version, or root setup. On other devices it may work, partially work, or not work at all.
+Developed and tested **only on the author's own phone and setup**: Galaxy S26 Ultra (SM-S9480), Android 17 / SDK 37, One UI Home 18.0.07.53 (`com.sec.android.app.launcher`), KernelSU + LSPosed 2.2.3 (libxposed API 101). It has not been tested on any other model, One UI version, or root setup. On other devices it may work, partially work, or not work at all.
 
 ## Features
 
@@ -46,7 +46,7 @@ Licensed under GPL-3.0.
 
 一個 LSPosed 模組（libxposed API 101），強制 Samsung One UI Home 的圖示套用統一形狀——包括三星圖示托盤平常保留預設 squircle 的傳統（非自適應）圖示——並涵蓋設定 app 列表與通知欄圖示。
 
-本模組**僅在作者本人的手機與環境測試過**：Galaxy S26 Ultra、Android 17、One UI Home 18.0.07.53（`com.sec.android.app.launcher`）、KernelSU + LSPosed。其他機型、One UI 版本或 root 環境皆未測試，在其他裝置上可能可用、部分可用，或完全不能用。
+本模組**僅在作者本人的手機與環境測試過**：Galaxy S26 Ultra（SM-S9480）、Android 17／SDK 37、One UI Home 18.0.07.53（`com.sec.android.app.launcher`）、KernelSU + LSPosed 2.2.3（libxposed API 101）。其他機型、One UI 版本或 root 環境皆未測試，在其他裝置上可能可用、部分可用，或完全不能用。
 
 ## 功能
 
