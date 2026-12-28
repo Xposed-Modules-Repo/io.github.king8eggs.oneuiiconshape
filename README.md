@@ -6,9 +6,9 @@ Developed and tested **only on the author's own phone and setup**: Galaxy S26 Ul
 
 ## Features
 
-- 15 icon shapes: diagonal cut, circle, rounded square, square, squircle, hexagon, octagon, diamond, pentagon, teardrop, leaf, arch, shield, heart, star
+- 15 icon shapes: diagonal cut, circle, rounded square, square, squircle, hexagon, octagon, diamond, pentagon, teardrop, learch, shield, heart, star
 - Per-shape adjustments (each shape remembers its own): scale, rotation, corner smoothing, diagonal cut overlay, with reset
-- Applies to home screen, app drawer, dock, folder icons, Settings app list, and notification shade icons
+- Applies to home screen, app drawer, dock, folder icons, Settings app list, and notification shade icons and share sheet icons (check IntentResolver in LSPosed scope for the share sheet)
 - Per-app custom icons (including system apps), applied by exact package name, with direct overlay; shape applies to custom icons after tapping Save settings
 - Restore default icon per app while keeping the selected shape
 - Icon DB tools: clear, rewrite, and restore One UI Home's icon cache database, plus a force-restart One UI Home button (root). DB rewrite verifies WAL checkpoint and SQLite integrity before writing back.
@@ -52,7 +52,7 @@ Licensed under GPL-3.0.
 
 - 15 種圖示形狀：斜切、圓形、圓角方形、正方形、squircle、六角形、八角形、菱形、五角形、水滴、葉形、拱形、盾形、心形、星形
 - 每種形狀可個別調整（各自記住設定）：縮放、旋轉、圓角平滑、斜切疊加，並可重置
-- 套用範圍：主畫面、程式集、Dock、資料夾圖示、設定 app 列表、通知欄圖示
+- 套用範圍：主畫面、程式集、Dock、資料夾圖示、設定 app 列表、通知欄圖示、分享面板圖示（分享面板需在 LSPosed 作用域勾選 IntentResolver）
 - 自訂個別 app 圖示（含 system app），以精確套件名套用、直接覆蓋；按 Save settings 後自訂圖示也會套形狀
 - 逐 app 恢復預設圖示，同時保留選定的形狀
 - 圖示 DB 工具：清除、改寫、復原 One UI Home 的圖示快取資料庫，另有強制重啟 One UI Home 按鈕（需 root）。DB 改寫寫回前會驗證 WAL checkpoint 與 SQLite 完整性。
