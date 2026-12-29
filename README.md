@@ -13,6 +13,7 @@ Developed and tested **only on the author's own phone and setup**: Galaxy S26 Ul
 - Restore default icon per app while keeping the selected shape
 - Icon DB tools: clear, rewrite, and restore One UI Home's icon cache database, plus a force-restart One UI Home button (root). DB rewrite verifies WAL checkpoint and SQLite integrity before writing back.
 - Settings UI with Default / Material You theme switch
+- - Composes icons from the exact activity icon when available, avoiding Samsung's baked-in squircle inner frame (in-app alternate icons preserved)
 
 ## Requirements
 
@@ -58,6 +59,7 @@ Licensed under GPL-3.0.
 - 逐 app 恢復預設圖示，同時保留選定的形狀
 - 圖示 DB 工具：清除、改寫、復原 One UI Home 的圖示快取資料庫，另有強制重啟 One UI Home 按鈕（需 root）。DB 改寫寫回前會驗證 WAL checkpoint 與 SQLite 完整性。
 - 設定介面可切換 Default／Material You 主題
+- 優先用 exact activity 圖示合成，避開三星預設 squircle 內框（app 內自訂替代圖示會保留）
 
 ## 系統需求
 
