@@ -12,6 +12,7 @@ Developed and tested **only on the author's own phone and setup**: Galaxy S26 Ul
 - Per-app custom icons (including system apps), applied by exact package name, with direct overlay; shape applies to custom icons after tapping Save settings
 - Restore default icon per app while keeping the selected shape
 - Icon DB tools: clear, rewrite, and restore One UI Home's icon cache database, plus a force-restart One UI Home button (root). DB rewrite verifies WAL checkpoint and SQLite integrity before writing back.
+- Settings UI with Default / Material You theme switch
 
 ## Requirements
 
@@ -56,6 +57,7 @@ Licensed under GPL-3.0.
 - 自訂個別 app 圖示（含 system app），以精確套件名套用、直接覆蓋；按 Save settings 後自訂圖示也會套形狀
 - 逐 app 恢復預設圖示，同時保留選定的形狀
 - 圖示 DB 工具：清除、改寫、復原 One UI Home 的圖示快取資料庫，另有強制重啟 One UI Home 按鈕（需 root）。DB 改寫寫回前會驗證 WAL checkpoint 與 SQLite 完整性。
+- 設定介面可切換 Default／Material You 主題
 
 ## 系統需求
 
