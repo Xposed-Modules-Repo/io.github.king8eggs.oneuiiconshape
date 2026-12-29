@@ -11,7 +11,7 @@ Developed and tested **only on the author's own phone and setup**: Galaxy S26 Ul
 - Applies to home screen, app drawer, dock, folder icons, Settings app list, and notification shade icons and share sheet icons (check IntentResolver in LSPosed scope for the share sheet)
 - Per-app custom icons (including system apps), applied by exact package name, with direct overlay; shape applies to custom icons after tapping Save settings
 - Restore default icon per app while keeping the selected shape
-- Icon DB tools: clear, rewrite, and restore One UI Home's icon cache database, plus a force-restart One UI Home button (root). DB rewrite verifies WAL checkpoint and SQLite integrity before writing back.
+- Icon DB tools: clear, rewrite, and restore One UI Home's icon cache database, plus a force-restart One UI Home button (root). DB rewrite verifies WAL checkpoint and SQLite integrity before writing back. DB push-back copies to a temp file first and aborts on failure without touching the live DB or old backup.
 - Settings UI with Default / Material You theme switch
 - Composes icons from the exact activity icon when available, avoiding Samsung's baked-in squircle inner frame (in-app alternate icons preserved)
 - Notification and Settings icons compose from the raw app icon, avoiding Samsung's squircle inner frame; defaults only Master switch and Auto-fit on
@@ -61,7 +61,7 @@ Licensed under GPL-3.0.
 - 套用範圍：主畫面、程式集、Dock、資料夾圖示、設定 app 列表、通知欄圖示、分享面板圖示（分享面板需在 LSPosed 作用域勾選 IntentResolver）
 - 自訂個別 app 圖示（含 system app），以精確套件名套用、直接覆蓋；按 Save settings 後自訂圖示也會套形狀
 - 逐 app 恢復預設圖示，同時保留選定的形狀
-- 圖示 DB 工具：清除、改寫、復原 One UI Home 的圖示快取資料庫，另有強制重啟 One UI Home 按鈕（需 root）。DB 改寫寫回前會驗證 WAL checkpoint 與 SQLite 完整性。
+- 圖示 DB 工具：清除、改寫、復原 One UI Home 的圖示快取資料庫，另有強制重啟 One UI Home 按鈕（需 root）。DB 改寫寫回前會驗證 WAL checkpoint 與 SQLite 完整性。DB 寫回先複製到暫存檔，失敗就中止、不動現有 DB 與舊備份。
 - 設定介面可切換 Default／Material You 主題
 - 優先用 exact activity 圖示合成，避開三星預設 squircle 內框（app 內自訂替代圖示會保留）
 - 通知欄與設定列表圖示用原始 app 圖示合成，避開 squircle 內框；預設只開 Master switch 與 Auto-fit
