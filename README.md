@@ -13,7 +13,7 @@ Developed and tested **only on the author's own phone and setup**: Galaxy S26 Ul
 - Restore default icon per app while keeping the selected shape
 - Icon DB tools: clear, rewrite, and restore One UI Home's icon cache database, plus a force-restart One UI Home button (root). DB rewrite verifies WAL checkpoint and SQLite integrity before writing back.
 - Settings UI with Default / Material You theme switch
-- - Composes icons from the exact activity icon when available, avoiding Samsung's baked-in squircle inner frame (in-app alternate icons preserved)
+- Composes icons from the exact activity icon when available, avoiding Samsung's baked-in squircle inner frame (in-app alternate icons preserved)
 
 ## Requirements
 
