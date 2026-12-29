@@ -15,6 +15,7 @@ Developed and tested **only on the author's own phone and setup**: Galaxy S26 Ul
 - Settings UI with Default / Material You theme switch
 - Composes icons from the exact activity icon when available, avoiding Samsung's baked-in squircle inner frame (in-app alternate icons preserved)
 - Notification and Settings icons compose from the raw app icon, avoiding Samsung's squircle inner frame; defaults only Master switch and Auto-fit on
+- Inset/circular icons also get the shape applied
 
 ## Requirements
 
@@ -62,6 +63,7 @@ Licensed under GPL-3.0.
 - 設定介面可切換 Default／Material You 主題
 - 優先用 exact activity 圖示合成，避開三星預設 squircle 內框（app 內自訂替代圖示會保留）
 - 通知欄與設定列表圖示用原始 app 圖示合成，避開 squircle 內框；預設只開 Master switch 與 Auto-fit
+- 內縮／圓形圖示也會套用形狀
 
 ## 系統需求
 
